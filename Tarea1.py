@@ -1,10 +1,10 @@
 1. Como podemos conectar un numero a un String?
-nombre = "edad: "
-edad = 18
-resultado = nombre + str(edad)
-print(resultado)
+	nombre = "edad: "
+	edad = 18
+	resultado = nombre + str(edad)
+	print(resultado)
 
-2. 2. De qué tipo son las variables justifica la respuesta (1.5 puntos)
+2. De qué tipo son las variables justifica la respuesta (1.5 puntos)
  a = "1"  (tipo str. esta entre comillas, por el cual es una cadena de texto)
  b = 1.0  (tipo float. tiene punto decimal)
  c = 1.5 + True  (tipo float. true vale 1, entonces 1.5 + 1 = 2.5, que es flotante)
@@ -16,4 +16,50 @@ print(resultado)
 3. Manipulando la variable palabra (concatenando y con los métodos de strings), convertirla (2 puntos)
 a. cambiar algunas letras por números
 	palabra = "hola" 
-	en "Ho14"
+	palabra = palabra.replace("o","0").replace("a","4")
+	print(palabra)
+b. remover espacios
+	palabra = "hola"
+	palabra = palabra.strip()
+	print(palabra)
+ c. cambiar mayúsculas y minúsculas
+	palabra = "HoLa"
+	palabra = palabra.swapcase()
+	print(palabra)
+d. poner la primera en mayúscula
+	palabra = "hola"
+	palabra = palabra.capitalize()
+	print(palabra)
+
+4. Explica qué hacen los métodos y da un ejemplo: (2 puntos)
+a. count()
+	texto = "banana"
+	print(texto.count("a"))
+b. find()
+	texto = "python"
+	print(texto.find("t"))
+c. isdigit()
+	texto = "12345"
+	print(texto.isdigit())
+d. replace()
+	texto = "hola mundo"
+	print(texto.replace("mundo", "Python"))
+
+5. Qué problema tiene declarar estas variables? (1.5 puntos)
+	 oración larga = 'hola mundo'
+	 palabra = 'hola' 'mundo'
+Correcciones
+	oracion_larga = "hola mundo"
+	palabra = 'hola' 'mundo'
+
+6. Investigar "fstring": qué son, cómo se usan y un ejemplo. (2.5 puntos)
+los f-string o formatted strings son una forma de insertar variables y expresiones dentro de una cadena de texto de manera sensilla. Se utilizan colocnado la letra
+f antes de las comillas y escribiendo las variables entre llaves {}
+f"texto {variable}"
+
+un ejemplo seria
+nombre = "juan"
+edad = 18
+mensaje = f"me llamo {nombre} y tengo {edad} años."
+print(mensaje)
+donde el resultado seria " me llamo juan y tengo 18 años."
